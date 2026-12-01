@@ -9,7 +9,7 @@ require (
 	github.com/aws/smithy-go v1.28.9
 	github.com/fujiwara/transhim v0.3.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/kms v0.37.2
+	k8s.io/kms v0.37.3
 )
 
 require (
