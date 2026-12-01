@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/fujiwara/transhim v0.3.0
 	github.com/ogen-go/ogen v1.25.0
-	github.com/sacloud/sacloud-sdk-go v0.7.0
-	github.com/sacloud/sakumock v0.14.0
+	github.com/sacloud/sacloud-sdk-go v0.7.1
+	github.com/sacloud/sakumock v0.15.1
 )
 
 require (
