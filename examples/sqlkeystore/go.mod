@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/fujiwara/transhim v0.3.0
 	github.com/jackc/pgx/v5 v5.13.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
