@@ -3,7 +3,7 @@
   // Renovate covers only what dependabot (dependabot.yml) cannot see: the
   // versions pinned in mise.toml and in the workflows, marked there with a
   // "# renovate: datasource=... depName=..." comment on the line above.
-  extends: ["config:recommended", ":disableDependencyDashboard", "schedule:monthly"],
+  extends: ["config:recommended", ":disableDependencyDashboard", "schedule:weekly"],
   enabledManagers: ["custom.regex"],
   customManagers: [
     {
