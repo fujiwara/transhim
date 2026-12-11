@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.1](https://github.com/fujiwara/transhim/compare/v0.3.0...v0.3.1) - 2026-12-11
+
+- Require transhim v0.3.0 in the examples by @fujiwara in https://github.com/fujiwara/transhim/pull/25
+- Update dependencies by @fujiwara in https://github.com/fujiwara/transhim/pull/37
+- Add Renovate for the versions dependabot cannot see, check weekly by @fujiwara in https://github.com/fujiwara/transhim/pull/38
+
 ## [v0.3.0](https://github.com/fujiwara/transhim/compare/v0.2.0...v0.3.0) - 2026-11-19
 
 - Require transhim v0.2.0 in the examples by @fujiwara in https://github.com/fujiwara/transhim/pull/15
