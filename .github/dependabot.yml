@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: gomod
     directory: "/"
     schedule:
-      interval: monthly
+      interval: weekly
     groups:
       aws-sdk-go-v2:
         patterns:
@@ -12,7 +12,7 @@ updates:
   - package-ecosystem: gomod
     directory: "/integration"
     schedule:
-      interval: monthly
+      interval: weekly
     groups:
       aws-sdk-go-v2:
         patterns:
@@ -21,7 +21,7 @@ updates:
   - package-ecosystem: gomod
     directory: "/examples/awskms"
     schedule:
-      interval: monthly
+      interval: weekly
     groups:
       aws-sdk-go-v2:
         patterns:
@@ -30,20 +30,20 @@ updates:
   - package-ecosystem: gomod
     directory: "/examples/sakurakms"
     schedule:
-      interval: monthly
+      interval: weekly
   - package-ecosystem: gomod
     directory: "/examples/sqlkeystore"
     schedule:
-      interval: monthly
+      interval: weekly
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: monthly
+      interval: weekly
   # the development backends in compose.yml
   - package-ecosystem: docker-compose
     directory: "/"
     schedule:
-      interval: monthly
+      interval: weekly
     ignore:
       # a Ceph major needs docker/ceph-demo.sh changes, and its x.1 releases
       # are RCs the tag cannot tell apart: bump it by hand

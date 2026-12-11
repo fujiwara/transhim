@@ -1,0 +1,47 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  // Renovate covers only what dependabot (dependabot.yml) cannot see: the
+  // versions pinned in mise.toml and in the workflows, marked there with a
+  // "# renovate: datasource=... depName=..." comment on the line above.
+  extends: ["config:recommended", ":disableDependencyDashboard", "schedule:weekly"],
+  enabledManagers: ["custom.regex"],
+  customManagers: [
+    {
+      customType: "regex",
+      managerFilePatterns: ["/^mise\\.toml$/", "/^\\.github/workflows/test\\.yml$/"],
+      matchStrings: [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\n[^\\n]*?(?<currentValue>v?\\d+\\.\\d+\\.\\d+)",
+      ],
+    },
+  ],
+  customDatasources: {
+    // versions.json lists "1.0.486.1" for the package aws-emulator_1.0.486-1
+    "aws-emulator": {
+      defaultRegistryUrlTemplate: "https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/versions.json",
+      transformTemplates: [
+        '{"releases": [versions.{"version": $replace(version, /^(\\d+\\.\\d+\\.\\d+)\\.\\d+$/, "$1")}]}',
+      ],
+    },
+  },
+  packageRules: [
+    {
+      matchDatasources: ["github-releases"],
+      extractVersion: "^v(?<version>.+)$",
+    },
+    {
+      matchDatasources: ["custom.aws-emulator"],
+      versioning: "regex:^(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$",
+    },
+    {
+      // release tags only (not v21.2.0-20261001 and the like)
+      matchPackageNames: ["quay.io/ceph/ceph"],
+      versioning: "regex:^v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$",
+    },
+    {
+      // each matrix entry stays on its Ceph release; a new one is added by hand
+      matchPackageNames: ["quay.io/ceph/ceph"],
+      matchUpdateTypes: ["major"],
+      enabled: false,
+    },
+  ],
+}

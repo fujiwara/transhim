@@ -1,5 +1,9 @@
 # Tools the workflows need besides Go and docker.
+# Renovate keeps them current (.github/renovate.json5).
 [tools]
+# renovate: datasource=github-releases depName=getsops/sops
 sops = "3.13.3" # integration/, TestSops
+# renovate: datasource=github-releases depName=openbao/openbao
 openbao = "2.7.2" # integration/, TestOpenBaoTransitSeal
+# renovate: datasource=github-releases depName=FalcoSuessgott/vault-kubernetes-kms
 "github:FalcoSuessgott/vault-kubernetes-kms" = "1.4.0" # integration/, TestKubernetesKMSPlugin
