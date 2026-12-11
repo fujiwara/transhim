@@ -6,7 +6,7 @@ services:
   # Reference Transit implementation, in dev mode (in-memory, unsealed).
   # start explicitly: docker compose up -d --wait openbao
   openbao:
-    image: ${OPENBAO_IMAGE:-openbao/openbao:2.7.2}
+    image: ${OPENBAO_IMAGE:-openbao/openbao:2.7.3}
     profiles: [openbao]
     environment:
       BAO_DEV_ROOT_TOKEN_ID: ${VAULT_TOKEN:-transhim-dev-token}
@@ -25,7 +25,7 @@ services:
   # Database for the SQL key store example (examples/sqlkeystore).
   # start explicitly: docker compose up -d --wait postgres
   postgres:
-    image: ${POSTGRES_IMAGE:-postgres:18.6}
+    image: ${POSTGRES_IMAGE:-postgres:19.0}
     profiles: [postgres]
     environment:
       POSTGRES_USER: transhim
