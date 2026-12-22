@@ -57,8 +57,8 @@ github.com/mitchellh/go-testing-interface v1.14.1 h1:jrgshOhYAUVNMAJiKbEu7EqAwgJ
 github.com/mitchellh/go-testing-interface v1.14.1/go.mod h1:gfgS7OtZj6MA4U1UrDRp04twqAjfvlZyCfX3sDjEym8=
 github.com/ogen-go/ogen v1.27.0 h1:UG/qw6yDuZix9MHyuAgmPfFiFAwlYYO19hFhigemSDQ=
 github.com/ogen-go/ogen v1.27.0/go.mod h1:Zw0DWTXeQCphGnuYKHzsJ3GiwlN66vgb5I211nNb0Ls=
-github.com/sacloud/sacloud-sdk-go v0.9.1 h1:2dKQhH+5P0wm/3PSxdQ8jmJZ4S797j1IgkM1ckEUvYc=
-github.com/sacloud/sacloud-sdk-go v0.9.1/go.mod h1:0PVl03A1lfVbxrJ98tCkHMtEzCQ+44UMO7SJh+TGuXk=
+github.com/sacloud/sacloud-sdk-go v0.10.0 h1:tAaH/JGJR8Wo1lQcIQjSA5uHYojpSF9pP3iW7hbJAHc=
+github.com/sacloud/sacloud-sdk-go v0.10.0/go.mod h1:MONU8A0o/1EIBCKZ4Hpx9I2HV44GCMW2Cc6rQ4wVIkg=
 github.com/sacloud/sakumock v0.17.0 h1:Gbvqc99MHWhSwrUST/UFJzGz95sqUpITVQCuMBJ6ZsI=
 github.com/sacloud/sakumock v0.17.0/go.mod h1:kvQKv9VkxhTnBj11ycRIO2kyhoNbh2Fb44zSalcTQdI=
 github.com/segmentio/asm v1.2.1 h1:DTNbBqs57ioxAD4PrArqftgypG4/qNpXoJx8TVXxPR0=
